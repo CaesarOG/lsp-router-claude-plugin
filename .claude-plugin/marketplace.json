@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "lsp-router-local",
+  "description": "Local marketplace hosting lsp-router-claude-plugin",
+  "owner": {
+    "name": "Neeraj Ramachandran"
+  },
+  "plugins": [
+    {
+      "name": "lsp-router",
+      "description": "Path-based LSP routing wrapper that dispatches requests to deno-lsp or typescript-language-server based on project markers (deno.json vs tsconfig.json).",
+      "category": "development",
+      "source": "./",
+      "author": {
+        "name": "Neeraj Ramachandran"
+      }
+    }
+  ]
+}

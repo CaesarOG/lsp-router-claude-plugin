@@ -1,0 +1,29 @@
+{
+  "name": "lsp-router-claude-plugin",
+  "version": "0.1.1",
+  "description": "Routes LSP requests to deno-lsp or typescript-language-server based on file path. Workaround for Claude Code's extension-only routing.",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": {
+    "lsp-router": "dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "test": "node --test dist/*.test.js"
+  },
+  "dependencies": {
+    "minimatch": "^10.0.1",
+    "vscode-jsonrpc": "^8.2.1",
+    "vscode-languageserver-protocol": "^3.17.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

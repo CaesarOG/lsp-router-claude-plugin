@@ -1,0 +1,8 @@
+{
+  "name": "lsp-router",
+  "version": "0.1.1",
+  "description": "Path-based routing wrapper that dispatches LSP requests to deno-lsp or typescript-language-server based on the file's project markers (deno.json vs tsconfig.json). Workaround for Claude Code's extension-only LSP routing.",
+  "author": {
+    "name": "Neeraj Ramachandran"
+  }
+}
