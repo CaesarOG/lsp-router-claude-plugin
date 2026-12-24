@@ -48,7 +48,7 @@ The marketplace is named `lsp-router-local` because it began as a local folder.
 
 ## Develop
 
-`dist/` is committed because Claude Code installs a plugin's npm dependencies but never runs its build. Rebuild and commit it with every change to `src/`, and raise the version in `package.json`, `.claude-plugin/plugin.json`, `src/server.ts` and `src/initParams.ts`, or installed copies won't update.
+`dist/` is committed because Claude Code installs a plugin's npm dependencies but never runs its build. Rebuild and commit it with every change to `src/`, and raise the version in `package.json`, `package-lock.json`, `.claude-plugin/plugin.json`, `src/server.ts` and `src/initParams.ts`, or installed copies won't update.
 
 ```bash
 npm ci
